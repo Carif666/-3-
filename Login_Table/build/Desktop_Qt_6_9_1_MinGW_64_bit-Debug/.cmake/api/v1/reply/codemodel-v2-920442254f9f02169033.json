@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-247e1d622fee5864aaed.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Login_Table",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Login_Table::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Login_Table-Debug-6b8b2b88d54fc5bd46f7.json",
+					"name" : "Login_Table",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Login_Table_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Login_Table_autogen-Debug-e379e289718b8fab17e5.json",
+					"name" : "Login_Table_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Login_Table_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Login_Table_autogen_timestamp_deps-Debug-13ecb18720ab1b7b89f5.json",
+					"name" : "Login_Table_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/QTproject/Login_Table/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/QTproject/Login_Table"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
